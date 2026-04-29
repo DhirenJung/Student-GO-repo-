@@ -10,8 +10,8 @@ import (
 )
 
 type Config struct {
-	Env     string `yaml:"env" env:"ENV" env-required:"true" env-default:"production"`
-	Storage string `yaml:"storage" env:"STORAGE" env-required:"true"`
+	Env         string `yaml:"env" env:"ENV" env-required:"true" env-default:"production"`
+	StoragePath string `yaml:"storage" env:"STORAGE" env-required:"true"`
 
 	HTTPServer HTTPServerConfig `yaml:"http_server"`
 }
